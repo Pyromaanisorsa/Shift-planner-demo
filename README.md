@@ -1,6 +1,7 @@
 # Vuorosuunnittelu (Shift Planner Demo)
 
 A small browser demo that helps a cleaning company's supervisor handle the day-to-day shift situation, especially when someone calls in sick.
+[Link to live demo](https://shift-planner-demo.netlify.app/)
 
 **The problem:** a cleaner is sick in the morning, and the supervisor has to find out quickly who can cover their shifts. Free time, skills, overlapping shifts and weekly hour limits all matter, and sometimes nobody is available at all.
 
